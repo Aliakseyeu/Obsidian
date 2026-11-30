@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Soft/Программы.md",
+                "file": "Git/Gitlab/Token.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Программы"
+              "title": "Token"
             }
           }
         ],
@@ -183,8 +183,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a1378d0b73bd5e28",
+  "active": "c044667250b0b982",
   "lastOpenFiles": [
+    "IDE/IDE.md",
+    "Git/Gitlab/Token.md",
+    "Git/Gitlab/Gitlab.md",
+    "Soft/Программы.md",
     "Links/Sandboxes.md",
     "Links/Protocols.md",
     "Книги/Авторы/Клим Жуков.md",
@@ -192,7 +196,6 @@
     "PHP/Composer/Composer.md",
     "Посмотреть.md",
     "IDE",
-    "Soft/Программы.md",
     "JavaScript/NodeJS & NPM/Install NodeJs, NPM.md",
     "JavaScript/NodeJS & NPM/Glob.md",
     "JavaScript/AlpineJS/Plugin.md",
@@ -209,9 +212,6 @@
     "Git/Amend.md",
     "Docker/Exec.md",
     "Docker/Docker.md",
-    "Docker/Containers List.md",
-    "Docker/Connect to xDebug.md",
-    "Docker/Connect to DB.md",
     "Soft",
     "Jira",
     "PHP/Laravel/Cookie",
