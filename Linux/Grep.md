@@ -2,6 +2,7 @@
 
 [[Linux]]
 [[Bash]]
+[[Text]]
 
 Эта команда найдет найдет строки с двумя вхождениями и подсветит вхождения
 
@@ -12,3 +13,5 @@ grep -iE --color=always 'some_text' access.log | grep -E --color=always 'another
 [[Color]]
 [[i]] 
 [[E]]
+
+Можно в вывод добавить строки до и после с помощью [[ABC]]

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Git/Gitlab/Token.md",
+                "file": "Linux/Text.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Token"
+              "title": "Text"
             }
           }
         ],
@@ -56,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "-C",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -185,8 +185,12 @@
   },
   "active": "c044667250b0b982",
   "lastOpenFiles": [
-    "IDE/IDE.md",
+    "Linux/Grep.md",
+    "Linux/ABC.md",
+    "PHP/Laravel/Tests/Как писать тест.md",
+    "Linux/Text.md",
     "Git/Gitlab/Token.md",
+    "IDE/IDE.md",
     "Git/Gitlab/Gitlab.md",
     "Soft/Программы.md",
     "Links/Sandboxes.md",
@@ -208,10 +212,6 @@
     "Git/Copy file from branch.md",
     "Git/Conflict.md",
     "Git/CherryPick.md",
-    "Git/Change Link To Repository.md",
-    "Git/Amend.md",
-    "Docker/Exec.md",
-    "Docker/Docker.md",
     "Soft",
     "Jira",
     "PHP/Laravel/Cookie",
