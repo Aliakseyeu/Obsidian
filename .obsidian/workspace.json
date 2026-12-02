@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux/Text.md",
+                "file": "Linux/r.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Text"
+              "title": "r"
             }
           }
         ],
@@ -185,10 +185,17 @@
   },
   "active": "c044667250b0b982",
   "lastOpenFiles": [
+    "PHP/CurrentTime.md",
+    "Linux/r.md",
+    "Linux/CurrentTime.md",
+    "Linux/Find.md",
+    "Linux/Output.md",
     "Linux/Grep.md",
+    "Linux/Text.md",
+    "Linux/rsync.md",
+    "Linux/MaxCount.md",
     "Linux/ABC.md",
     "PHP/Laravel/Tests/Как писать тест.md",
-    "Linux/Text.md",
     "Git/Gitlab/Token.md",
     "IDE/IDE.md",
     "Git/Gitlab/Gitlab.md",
@@ -205,13 +212,6 @@
     "JavaScript/AlpineJS/Plugin.md",
     "JavaScript/AlpineJS/AlpineJs.md",
     "JavaScript/Animation Duration.md",
-    "Git/Git.md",
-    "Git/Fetch.md",
-    "Git/Empty Commit.md",
-    "Git/Copy Files.md",
-    "Git/Copy file from branch.md",
-    "Git/Conflict.md",
-    "Git/CherryPick.md",
     "Soft",
     "Jira",
     "PHP/Laravel/Cookie",
