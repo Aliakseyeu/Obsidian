@@ -10,3 +10,4 @@ php -r 'echo date("Y-m-d H:i:s"), PHP_EOL;'
 ```
 
 Посмотреть время самой системы можно с помощью [[Linux/CurrentTime|CurrentTime]]
+Флаг [[r]]

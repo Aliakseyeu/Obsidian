@@ -44,6 +44,8 @@ cat filename.txt
 
 Вывести первые 10 строк или 5
 
+Флаг [[n]]
+
 ```bash
 head filename.txt
 head -n 5 filename.txt
