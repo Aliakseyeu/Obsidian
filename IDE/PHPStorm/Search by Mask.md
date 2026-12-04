@@ -1,3 +1,8 @@
+#regexp 
+
+[[IDE]]
+[[PhpStorm]]
+[[RegularExpression]]
 
 ```
 project::\$types[^\s]*\[0\]
@@ -37,4 +42,4 @@ project::$types ->foo[0] // пробел
 project::\$types[^\s]+\[0\]
 ```
 
-[[Шпаргалка]]
+[[Hints]]
