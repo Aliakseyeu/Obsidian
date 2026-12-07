@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PHP/Laravel/Artisan/Confirmation.md",
+                "file": "PHP/Laravel/Tests/DatabaseTransactions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Confirmation"
+              "title": "DatabaseTransactions"
             }
           }
         ],
@@ -185,8 +185,14 @@
   },
   "active": "ff9c3f97681afafb",
   "lastOpenFiles": [
-    "RegularExpressions/Greed.md",
+    "PHP/Laravel/Tests/AssertInArray.md",
+    "PHP/Laravel/Tests/Как писать тест.md",
+    "PHP/Laravel/Tests/WithoutMiddleware.md",
+    "PHP/Laravel/Tests/HttpFake.md",
+    "PHP/Laravel/Tests/Test.md",
+    "PHP/Laravel/Http.md",
     "PHP/Laravel/Artisan/Confirmation.md",
+    "RegularExpressions/Greed.md",
     "RegularExpressions/Hints.md",
     "RegularExpressions/Letters.md",
     "RegularExpressions/Digits.md",
@@ -205,12 +211,6 @@
     "Linux/Flags/Flag.md",
     "Linux/Flags/MaxCount.md",
     "RegularExpressions/RegularExpression.md",
-    "PHP/CurrentTime.md",
-    "Linux/CurrentTime.md",
-    "Linux/Flags/r.md",
-    "Linux/Find.md",
-    "Linux/Output.md",
-    "Linux/Grep.md",
     "IDE",
     "Soft",
     "Jira",
