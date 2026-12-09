@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Git/ls-files.md",
+                "file": "Git/Copy file from branch.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ls-files"
+              "title": "Copy file from branch"
             }
           }
         ],
@@ -185,13 +185,13 @@
   },
   "active": "96f4af215d1ced19",
   "lastOpenFiles": [
-    "Git/ls-tree.md",
+    "Git/Copy Files.md",
     "Git/ls-files.md",
+    "Git/ls-tree.md",
     "Git/Без названия.md",
     "Git/Без названия",
     "Linux/Flags/r.md",
     "Git/Copy file from branch.md",
-    "Git/Copy Files.md",
     "IDE/PHPStorm/Reset Trial.md",
     "PHP/Resource Usage.md",
     "Docker/Cp.md",
