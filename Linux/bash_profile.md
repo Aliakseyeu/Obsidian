@@ -22,3 +22,5 @@ pa() {
     sudo -u www-root php artisan $1
 }
 ```
+
+файл ~/.bash_profile срабатывает при входе в систему в отличие от [[bashrc]]

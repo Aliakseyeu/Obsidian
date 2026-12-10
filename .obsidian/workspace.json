@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PHP/Laravel/Tests/InteractsWithTime/TravelTo.md",
+                "file": "Linux/History.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TravelTo"
+              "title": "History"
             }
           }
         ],
@@ -185,12 +185,17 @@
   },
   "active": "96f4af215d1ced19",
   "lastOpenFiles": [
+    "Linux/bash_profile.md",
+    "Linux/bashrc.md",
+    "Linux/Bash.md",
+    "Linux/History.md",
+    "Linux/Без названия.md",
+    "PHP/Laravel/Tests/InteractsWithTime/TravelTo.md",
     "PHP/Laravel/Tests/InteractsWithTime/Travel.md",
     "PHP/Laravel/Tests/InteractsWithTime/InteractsWithTime.md",
     "PHP/Laravel/Tests/InteractsWithTime/FreezeTime.md",
     "PHP/Laravel/Carbon/Carbon.md",
     "PHP/Laravel/Carbon/Date.md",
-    "PHP/Laravel/Tests/InteractsWithTime/TravelTo.md",
     "PHP/Laravel/Tests/InteractsWithTime",
     "Git/Copy file from branch.md",
     "Git/Copy Files.md",
@@ -208,11 +213,6 @@
     "IDE/PHPStorm/Search by Mask.md",
     "PHP/Laravel/Artisan/Confirmation.md",
     "Soft/WindscribeVPN.md",
-    "PHP/GoogleService.md",
-    "PHP/json.md",
-    "PHP/mb_str_split.md",
-    "PHP/PHP.md",
-    "PHP/CurrentTime.md",
     "IDE",
     "Soft",
     "Jira",
