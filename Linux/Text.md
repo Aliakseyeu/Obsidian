@@ -20,6 +20,14 @@ echo "text" > filename.txt
 echo "text" >> filename.txt
 ```
 
+С новой строки
+
+```bash
+echo -e "\ntext" >> filename.txt
+```
+
+[[Linux/Flags/e|e]]
+
 ---
 
 Дописать в начало файла
