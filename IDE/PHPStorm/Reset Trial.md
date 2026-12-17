@@ -151,3 +151,26 @@ pause
 - Удалить папку ~/.java/.userPrefs
 
 ![[reset_phpstorm_trial 1.sh]]
+
+---
+
+2026.3 on MacOs
+
+```sh
+#!/usr/bin/env bash
+
+echo "Close PhpStorm"
+killall PhpStorm 2>/dev/null
+sleep 2
+
+otherPath=~/Library/Application\ Support/JetBrains/PhpStorm2024.1/options/other.xml
+
+echo "Reset trial"
+sed -i '' '/&quot;evlsprt/d' "$otherPath" 2> /dev/null
+rm -f ~/Library/Preferences/com.apple.java.util.prefs.plist
+
+echo "Clear cache"
+killall cfprefsd 2>/dev/null
+
+echo "Finished successfully"
+```

@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux/Flags/e.md",
+                "file": "IDE/PHPStorm/Reset Trial.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "e"
+              "title": "Reset Trial"
             }
           }
         ],
@@ -195,9 +195,10 @@
   },
   "active": "c8e1980e6325e40b",
   "lastOpenFiles": [
+    "IDE/PHPStorm/Reset Trial.md",
+    "Linux/Flags/e.md",
     "Linux/Text.md",
     "Linux/Flags/E.md",
-    "Linux/Flags/e.md",
     "Linux/Cron.md",
     "Git/Search.md",
     "MySQL/SELECT FOR UPDATE.md",
@@ -221,7 +222,6 @@
     "Git/Без названия.md",
     "Git/Без названия",
     "Linux/Flags/r.md",
-    "IDE/PHPStorm/Reset Trial.md",
     "PHP/Resource Usage.md",
     "IDE",
     "Soft",
