@@ -11,24 +11,14 @@
             "id": "c8e1980e6325e40b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "IDE/PHPStorm/Reset Trial.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "aFile": "Linux/Flags/E.md",
+                "bFile": "Linux/Flags/E.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Reset Trial"
+              "icon": "diff",
+              "title": "Diff: E  (Working Tree)"
             }
           }
         ],
